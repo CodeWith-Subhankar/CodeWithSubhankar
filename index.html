@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Subhankar Panda's portfolio for AI-assisted web development, Advanced Python, design and data management."><title>Subhankar Panda | CodeWithSubhankar</title>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#fff;color:#192337;font:16px/1.65 system-ui,sans-serif}a{color:inherit;text-decoration:none}a:hover{color:#245ac4}a:focus-visible{outline:2px solid #245ac4;outline-offset:4px}.wrap{max-width:1120px;margin:auto;padding:0 28px}header{border-bottom:1px solid #e2e8f0;background:#fff}nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}.brand{font-size:21px;font-weight:750;letter-spacing:-1px}.accent,.eyebrow{color:#245ac4}.links{display:flex;gap:22px;font-size:14px;color:#46546b}.hero{padding:76px 0 68px;display:grid;grid-template-columns:1.2fr 1fr;align-items:center;gap:48px}.eyebrow{font:600 13px system-ui,sans-serif;letter-spacing:1.8px;text-transform:uppercase}.status{display:inline-block;border:1px solid #cbdcfb;background:#eff5ff;border-radius:24px;padding:6px 12px;letter-spacing:1px}.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#3274e5;margin-right:8px}h1{font-size:clamp(44px,6vw,76px);line-height:1.06;letter-spacing:-.065em;margin:20px 0}h2{font-size:34px;letter-spacing:-1.5px;line-height:1.2;margin:10px 0 20px}h3{margin:0 0 8px;font-size:20px}p{color:#495971;margin:10px 0 20px}.lead{font-size:19px}.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}.btn{display:inline-block;padding:11px 19px;border-radius:9px;border:1px solid #c9d5e6;font-weight:650}.primary{background:#245ac4;color:white;border-color:#245ac4}.primary:hover{background:#19479f;color:white}.terminal,.card{border:1px solid #dce4ee;background:#fff;border-radius:15px;overflow:hidden}.terminal{box-shadow:0 16px 45px #203d7314}.bar{display:flex;align-items:center;gap:7px;padding:14px 18px;background:#f1f5fa;border-bottom:1px solid #dce4ee}.bar i{width:10px;height:10px;border-radius:50%;background:#e36a65}.bar i:nth-child(2){background:#e3ad42}.bar i:nth-child(3){background:#43a67a}.bar small{margin-left:auto;color:#52647b;font-family:monospace}pre{margin:0;padding:24px 18px;font:clamp(12px,1.4vw,16px)/1.9 monospace;white-space:pre-wrap;overflow-wrap:anywhere;color:#26364f}.purple{color:#7545aa}.section{border-top:1px solid #e0e6ef;padding:44px 0}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.card{padding:22px;background:#f8fafc}.num{font:600 13px system-ui,sans-serif;color:#245ac4;display:block;margin-bottom:12px}.card p{font-size:15px;margin-bottom:0}.tags{display:flex;flex-wrap:wrap;gap:8px}.tag{padding:6px 13px;border:1px solid #d6e0ed;background:#f5f8fd;border-radius:30px;color:#34465f;font-size:14px}.contact{background:#f0f6ff;border:1px solid #cddff9;border-radius:16px;padding:28px}.play{display:inline-flex;align-items:center;gap:9px;margin-top:20px;padding:10px 15px;border:1px solid #dce4ee;border-radius:12px;color:#26364f;font-weight:650;background:white}.play svg{width:26px;height:29px}footer{border-top:1px solid #e0e6ef;padding:22px 0;color:#52647b;font-size:14px}@media(max-width:720px){.hero,.grid{grid-template-columns:1fr}.hero{padding:42px 0;gap:26px}nav{padding:14px 0}.links{gap:14px;flex-wrap:wrap}.wrap{padding:0 20px}}
+.portrait{width:100%;max-width:440px;justify-self:center;aspect-ratio:1;border-radius:50%;overflow:hidden;box-shadow:0 14px 38px #234b8229;border:5px solid #edf4ff}.portrait img{width:100%;height:100%;object-fit:cover;display:block}.terminal{max-width:720px}
+.brand-animation{display:inline-flex;align-items:center;gap:10px;margin-bottom:20px;padding:9px 14px;border:1px solid #d7e5fa;border-radius:12px;background:linear-gradient(110deg,#f1f7ff,#fff,#e9f3ff);background-size:220% 100%;animation:brand-shine 5s ease-in-out infinite;color:#245ac4;font:700 clamp(16px,2.4vw,24px)/1.4 monospace;max-width:100%}
+.brand-animation .brackets{color:#397be3;animation:brand-pulse 2s ease-in-out infinite}
+.brand-animation .word{display:inline-block;overflow:hidden;white-space:nowrap;width:17ch;animation:brand-type 4s steps(17,end) infinite}
+.brand-animation .cursor{width:2px;height:1.15em;background:#245ac4;animation:brand-blink .8s step-end infinite;margin-left:-10px}
+@keyframes brand-type{0%,8%{width:0}55%,100%{width:17ch}}
+@keyframes brand-blink{50%{opacity:0}}
+@keyframes brand-shine{50%{background-position:100% 0}}
+@keyframes brand-pulse{50%{transform:scale(1.1);color:#6c49c6}}
+@media(prefers-reduced-motion:reduce){.brand-animation,.brand-animation .brackets,.brand-animation .word,.brand-animation .cursor{animation:none}.brand-animation .word{width:auto}.brand-animation .cursor{display:none}}
+
+/* Animated aura */
+.hero{position:relative;isolation:isolate}
+.hero::before{content:"";position:absolute;z-index:-1;inset:4% 0;pointer-events:none;background:radial-gradient(ellipse at 78% 45%,#dcecff 0%,transparent 49%),radial-gradient(ellipse at 42% 70%,#f0eaff 0%,transparent 44%);opacity:.7;animation:aura-wash 9s ease-in-out infinite alternate}
+.portrait{position:relative;overflow:visible;border:0;box-shadow:none;z-index:0}
+.portrait::before,.portrait::after{content:"";position:absolute;pointer-events:none;z-index:-1;border-radius:50%;inset:-9px}
+.portrait::before{background:conic-gradient(from 0deg,#49b7ff,#a78bfa,#e5a4ff,#60a5fa,#49b7ff);filter:blur(18px);opacity:.75;animation:aura-spin 8s linear infinite}
+.portrait::after{inset:-4px;background:conic-gradient(from 0deg,#67b8ff,#b49aff,#75d8ff,#67b8ff);animation:aura-spin 5s linear infinite}
+.portrait img{border-radius:50%;border:5px solid #fff}
+@keyframes aura-spin{to{transform:rotate(360deg)}}
+@keyframes aura-wash{from{transform:scale(.96);opacity:.45}to{transform:scale(1.02);opacity:.9}}
+@media(prefers-reduced-motion:reduce){.hero::before,.portrait::before,.portrait::after{animation:none}}
+
+/* Neon theme */
+body{background:#080e1b;color:#eaf4ff}
+header{background:#0c1424;border-color:#22334d}
+.links,p,.card p,footer{color:#b7c8df}
+.accent,.eyebrow,.num{color:#65ddff}
+.brand{color:#eff9ff}
+a:hover{color:#80eaff}
+.hero::before{background:radial-gradient(ellipse at 78% 45%,#174a78 0%,transparent 52%),radial-gradient(ellipse at 38% 65%,#39245d 0%,transparent 48%);opacity:.85}
+.status,.tag,.btn{background:#111e32;border-color:#304b69;color:#dceeff}
+.dot{background:#55ddff;box-shadow:0 0 12px #55ddff}
+.primary{background:linear-gradient(110deg,#64dfff,#a89bff);color:#081325;border-color:#78cfff;box-shadow:0 0 20px #4abfff38}
+.primary:hover{color:#081325;filter:brightness(1.1)}
+.section,footer{border-color:#26364e}
+.card,.terminal{background:#101a2c;border-color:#2a405f;box-shadow:0 8px 30px #0002}
+.bar{background:#17253b;border-color:#2a405f}
+.bar small,pre{color:#c2d8f1}
+.contact{background:linear-gradient(120deg,#122940,#211a3e);border-color:#38577a}
+.play{background:#142238;color:#dceeff;border-color:#304b69}
+.brand-animation{background:linear-gradient(110deg,#12243a,#19223b,#292044);color:#69e1ff;border-color:#31547b;box-shadow:0 0 20px #40bfff20}
+.brand-animation .brackets,.brand-animation .cursor{color:#6de1ff}
+.brand-animation .cursor{background:#6de1ff}
+.portrait img{border-color:#18263e}
+.portrait::before{opacity:1;filter:blur(22px)}
+h1 .accent{text-shadow:0 0 24px #46c9ff55}
+
+/* Ambient neon motion */
+body{position:relative;isolation:isolate}
+.ambient{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none;opacity:.6}
+.ambient::before{content:"";position:absolute;inset:-80px;background-image:linear-gradient(#4b91d012 1px,transparent 1px),linear-gradient(90deg,#4b91d012 1px,transparent 1px);background-size:48px 48px;animation:grid-drift 18s linear infinite}
+.particle{position:absolute;bottom:-15px;left:var(--x);width:4px;height:4px;border-radius:50%;background:#69dfff;box-shadow:0 0 10px 2px #3cbcff;opacity:0;animation:particle-rise var(--duration) linear var(--delay) infinite}
+@keyframes grid-drift{to{transform:translate(48px,48px)}}
+@keyframes particle-rise{0%{transform:translate(0,0);opacity:0}12%{opacity:.8}85%{opacity:.45}100%{transform:translate(55px,-105vh);opacity:0}}
+.card{transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease}
+.card:hover{transform:translateY(-4px);border-color:#57c8ff;box-shadow:0 8px 28px #26aaff30}
+.reveal-ready{opacity:0;transform:translateY(18px);transition:opacity .65s ease,transform .65s ease}
+.reveal-ready.visible{opacity:1;transform:translateY(0)}
+@media(prefers-reduced-motion:reduce){.ambient{display:none}.reveal-ready{opacity:1;transform:none;transition:none}.card{transition:none}.card:hover{transform:none}}
+</style></head><body><div class="ambient" aria-hidden="true"><i class="particle" style="--x:0%;--duration:12s;--delay:-0.0s"></i><i class="particle" style="--x:37%;--duration:13s;--delay:-1.3s"></i><i class="particle" style="--x:74%;--duration:14s;--delay:-2.6s"></i><i class="particle" style="--x:11%;--duration:15s;--delay:-3.9s"></i><i class="particle" style="--x:48%;--duration:16s;--delay:-5.2s"></i><i class="particle" style="--x:85%;--duration:17s;--delay:-6.5s"></i><i class="particle" style="--x:22%;--duration:18s;--delay:-7.8s"></i><i class="particle" style="--x:59%;--duration:12s;--delay:-9.1s"></i><i class="particle" style="--x:96%;--duration:13s;--delay:-10.4s"></i><i class="particle" style="--x:33%;--duration:14s;--delay:-11.7s"></i><i class="particle" style="--x:70%;--duration:15s;--delay:-13.0s"></i><i class="particle" style="--x:7%;--duration:16s;--delay:-14.3s"></i><i class="particle" style="--x:44%;--duration:17s;--delay:-15.6s"></i><i class="particle" style="--x:81%;--duration:18s;--delay:-16.9s"></i><i class="particle" style="--x:18%;--duration:12s;--delay:-18.2s"></i><i class="particle" style="--x:55%;--duration:13s;--delay:-19.5s"></i><i class="particle" style="--x:92%;--duration:14s;--delay:-20.8s"></i><i class="particle" style="--x:29%;--duration:15s;--delay:-22.1s"></i><i class="particle" style="--x:66%;--duration:16s;--delay:-23.4s"></i><i class="particle" style="--x:3%;--duration:17s;--delay:-24.7s"></i><i class="particle" style="--x:40%;--duration:18s;--delay:-26.0s"></i><i class="particle" style="--x:77%;--duration:12s;--delay:-27.3s"></i></div>
+<header><nav class="wrap"><a class="brand" href="#home"><span class="accent">&lt;/&gt;</span> CodeWithSubhankar</a><div class="links"><a href="#about">About</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#recognition">Recognition</a><a href="#contact">Contact</a></div></nav></header>
+<main class="wrap" id="home">
+<section class="hero"><div><div class="brand-animation" aria-label="CodeWithSubhankar"><span class="brackets" aria-hidden="true">&lt;/&gt;</span><span class="word" aria-hidden="true">CodeWithSubhankar</span><span class="cursor" aria-hidden="true"></span></div><div class="eyebrow status"><i class="dot"></i>Student portfolio</div><h1>Subhankar <span class="accent">Panda.</span></h1><p class="lead">Science student focused on AI-assisted web development, advanced Python and Google Play development.</p><p>Based in Odisha, India. <strong>Learn. Build. Innovate.</strong></p><div class="actions"><a class="btn primary" href="#projects">Explore projects ↓</a><a class="btn" href="#contact">Get in touch</a></div></div>
+<div class="portrait"><img src="subhankar-profile.png" alt="Subhankar Panda — CodeWithSubhankar profile artwork"></div></section>
+<section class="section"><div class="eyebrow">Developer profile</div><h2>My profile in Python</h2><div class="terminal"><div class="bar"><i></i><i></i><i></i><small>profile.py</small></div><pre>class Developer:
+    def __init__(self):
+        self.name = &quot;Subhankar Panda&quot;
+        self.username = &quot;CodeWith-Subhankar&quot;
+        self.location = &quot;Odisha, India&quot;
+        self.skills = [
+            &quot;Artificial Intelligence&quot;,
+            &quot;Advanced Python&quot;,
+            &quot;C++&quot;, &quot;Java&quot;, &quot;SQL&quot;,
+            &quot;AI Web Development&quot;,
+            &quot;Automation&quot;,
+            &quot;Software Development&quot;,
+            &quot;Google Play Development&quot;,
+            &quot;Graphic Design&quot;,
+            &quot;MS Word&quot;, &quot;MS Excel&quot;,
+            &quot;Data Entry&quot;, &quot;Tally Basics&quot;
+        ]
+        self.goal = &quot;Become a Professional AI Engineer&quot;
+
+    def motto(self):
+        return &quot;Learn. Build. Innovate.&quot;
+
+me = Developer()
+print(me.motto())</pre></div></section>
+<section class="section" id="about"><div class="eyebrow">01 / About</div><h2>About me</h2><p>I’m Subhankar Panda, a Science student interested in computing, data management, advanced Python, C++, Java, SQL and AI-assisted website development. I also focus on Google Play development. I enjoy learning through practical projects and am seeking entry-level opportunities where I can apply my adaptability and attention to detail.</p><div class="tags"><span class="tag">Artificial Intelligence</span><span class="tag">Automation</span><span class="tag">Software Development</span><span class="tag">Cybersecurity</span><span class="tag">AI web development</span><span class="tag">Advanced Python</span><span class="tag">Google Play Developer</span><span class="tag">C++</span><span class="tag">Java</span><span class="tag">SQL</span><span class="tag">MS Word</span><span class="tag">MS Excel</span><span class="tag">Data entry</span><span class="tag">Tally basics</span><span class="tag">Graphic design</span></div><h3 style="margin-top:24px">Learning interests</h3><div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">Git</span><span class="tag">Android development</span></div></section>
+<div class="play"><svg viewBox="0 0 28 32" aria-hidden="true"><path fill="#4285F4" d="M2 1 L18 16 L2 31Z"/><path fill="#34A853" d="M2 1 L22 12 L18 16Z"/><path fill="#EA4335" d="M2 31 L18 16 L22 20Z"/><path fill="#FBBC04" d="M18 16 L22 12 L28 16 L22 20Z"/></svg><span>Google Play · Developer focus</span></div>
+<section class="section" id="projects"><div class="eyebrow">02 / Practice</div><h2>Projects &amp; practical experience</h2><div class="grid">
+<article class="card"><span class="num">01 / Web</span><h3>AI-Powered Website Development</h3><p>Designed and deployed responsive web pages using generative AI, prompt-to-layout workflows and custom structure enhancements.</p></article>
+<article class="card"><span class="num">02 / Office</span><h3>Spreadsheet Management</h3><p>Organized records and calculated datasets in Excel using formulas, sorting and clear data presentation.</p></article>
+<article class="card"><span class="num">03 / Design</span><h3>Graphic Design &amp; Digital Media</h3><p>Created digital banners, social creatives and visual content for school presentations and promotional materials.</p></article>
+<article class="card"><span class="num">04 / Programming</span><h3>Python Problem-Solving</h3><p>Wrote foundational scripts for basic calculations, file logic and structured problem-solving tasks.</p></article>
+</div></section>
+<section class="section" id="education"><div class="eyebrow">03 / Education</div><h2>Academic background</h2><div class="grid"><article class="card"><span class="num">2026 · CHSE</span><h3>12th Science</h3><p>Godabarish Mahavidyalaya H.S. School</p></article><article class="card"><span class="num">2023 · CBSE</span><h3>10th Standard</h3><p>Kendriya Vidyalaya INS Chilka</p></article></div><p>Languages: English, Odia and Hindi.</p></section>
+<section class="section" id="google-profile"><div class="eyebrow">Developer community</div><h2>Google Developer Program</h2><article class="card"><h3>My developer profile</h3><p>Visit my Google Developer profile for publicly shared activity and badges.</p><a class="btn primary" href="https://me.developers.google.com/u/104901370083233688747" target="_blank" rel="noopener noreferrer">View Google Developer profile ↗</a></article></section>
+<section class="section" id="recognition"><div class="eyebrow">Recognition</div><h2>LearnTube.ai</h2><article class="card"><span class="num">2026 · Python</span><h3>India’s Top 1000 Awards</h3><p>India’s Top 1000 Awards 2026 · Python score: 70%.</p><p>Award status: Verified.</p></article></section>
+<section class="section" id="contact"><div class="contact"><div class="eyebrow">04 / Contact</div><h2>Let’s connect</h2><p>For opportunities and project conversations, reach me by email.</p><a class="btn primary" href="mailto:codewithsubhankar24@gmail.com">Email Subhankar ↗</a><p>codewithsubhankar24@gmail.com</p></div></section>
+</main><footer><div class="wrap">© <span id="year"></span> CodeWithSubhankar</div></footer><script>document.getElementById('year').textContent=new Date().getFullYear()</script><script>
+if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+ const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+   if (entry.isIntersecting) { entry.target.classList.add('visible'); observer.unobserve(entry.target); }
+  });
+ }, {threshold:0.08});
+ document.querySelectorAll('.section .card').forEach(card => {card.classList.add('reveal-ready'); observer.observe(card);});
+}
+</script></body></html>
+
+
